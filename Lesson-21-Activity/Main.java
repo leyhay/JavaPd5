@@ -10,7 +10,14 @@ class Main {
   void init(){
     print(penny);
     print(tworand);
+    print("Enter a random integer");
+    int o = Input.readInt();
+    print("Enter another random integer");
+    int t = Input.readInt();
   }
+
+
+
   void penny(){
     int count= 0;
     while(!(p<5.00)){
@@ -32,29 +39,9 @@ class Main {
     print("Yay! You guessed correctly!");
   }
   int GCF(int one, int two){
-
+    h
   }
 
-  void menu{
-    print("Choose one of the functions : 
-    1- Penny vs Dollar
-    2- Addition game
-    3- Calculate the GCF of two integers
-    4- Exit the game");
-    int answer = Input.readInt();
-    
-    if (answer == 1)
-      print(penny);
-    else if(answer == 2)
-      print(tworand);
-    else if(answer == 3)
-      print(GCF);
-    else if(answer==4)
-      print("Okay, exiting now.");
-    else
-      print("ERROR");
-  }
-  
   
 
   
