@@ -12,7 +12,9 @@ Write a function GCF that accepts two integers, calculates and returns the GCF (
 
 
 Challenge 4:
-Write a menu function called menu that allows a user to choose one of the three functions written above. Also include a choice to exit out.
+Write a menu function called menu that allows a user to choose
+ one of the three functions written above. Also include a 
+ choice to exit out.
 Example:
 Welcome Looney Tune's System
 Select from the following choices:

@@ -12,11 +12,12 @@ class Main {
     print(tworand);
   }
   void penny(){
-    count+=0;
+    int count= 0;
     while(!(p<5.00)){
+      count += 1;
       double pen = Math.pow(0.01,count);
     }
-    print("It takes " +penny+" amount of days for the penny to double to get to or surpass 5 dollars.");
+    print("It takes " +count+" amount of days for the penny to double to get to or surpass 5 dollars.");
   }
   void tworand(){
     int first = randInt(1,10);
@@ -29,6 +30,29 @@ class Main {
       guess = Input.readInt();
     }
     print("Yay! You guessed correctly!");
+  }
+  int GCF(int one, int two){
+
+  }
+
+  void menu{
+    print("Choose one of the functions : 
+    1- Penny vs Dollar
+    2- Addition game
+    3- Calculate the GCF of two integers
+    4- Exit the game");
+    int answer = Input.readInt();
+    
+    if (answer == 1)
+      print(penny);
+    else if(answer == 2)
+      print(tworand);
+    else if(answer == 3)
+      print(GCF);
+    else if(answer==4)
+      print("Okay, exiting now.");
+    else
+      print("ERROR");
   }
   
   

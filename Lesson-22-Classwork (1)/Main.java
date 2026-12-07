@@ -6,7 +6,7 @@ class Main {
   void printt(Object o){ System.out.print(o);}
 
   void init(){
-   String[] friends ={"sarah","elly","katelyn"};
+   String[] friends = {"sarah","elly","katelyn"};
 
    double[] temp = {4,67,90,35,102,81};
    double[] f = convert(temp);
