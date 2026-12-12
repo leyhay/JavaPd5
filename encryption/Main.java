@@ -17,11 +17,11 @@ class Main {
     sub[4] = 'u';
 
     char[] sub2 = new char[5];
-    sub2[0] = '\u2663';  // Club
-    sub2[1] = '\u2660';  // Heart
-    sub2[2] = '\u2665';  // Spade
-    sub2[3] = '\u2666';  // Diamond
-    sub2[4] = '\u2836';  // Bralle symbol
+    sub2[0] = '\u2801';  // a
+    sub2[1] = '\u2811';  // e
+    sub2[2] = '\u2814';  // i
+    sub2[3] = '\u2851';  // o
+    sub2[4] = '\u2836';  // u
 
     print(indexOf('e',sub));
     print(indexOf('\u2836',sub2));
