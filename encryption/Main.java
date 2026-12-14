@@ -17,11 +17,11 @@ class Main {
     sub[4] = 'u';
 
     char[] sub2 = new char[5];
-    sub2[0] = '/u6536';  // a
-    sub2[1] = '/u2811';  // e
-    sub2[2] = '/u2814';  // i
-    sub2[3] = '/u2851';  // o
-    sub2[4] = '/u2836';  // u
+    sub2[0] = '\u2536';  // a
+    sub2[1] = '\u2811';  // e
+    sub2[2] = '\u2814';  // i
+    sub2[3] = '\u2851';  // o
+    sub2[4] = '\u2836';  // u
 
 //now constonats
     char[] sub3 = new char[21];
@@ -48,27 +48,27 @@ class Main {
     sub3[20] = 'z';
 
     char[] sub4 = new char[21];
-    sub4[0] = '/u25910';
-    sub4[1] = '/u25910';
-    sub4[2] = '/u25910';
-    sub4[3] = '/u25910';
-    sub4[4] = 'g';
-    sub4[5] = 'h';
-    sub4[6] = 'j';
-    sub4[7] = 'k';
-    sub4[8] = 'l';
-    sub4[9] = 'm';
-    sub4[10] = 'n';
-    sub4[11] = 'p';
-    sub4[12] = 'q';
-    sub4[13] = 'r';
-    sub4[14] = 's';
-    sub4[15] = 't';
-    sub4[16] = 'v';
-    sub4[17] = 'w';
-    sub4[18] = 'x';
-    sub4[19] = 'y';
-    sub4[20] = 'z';
+    sub4[0] = '\u2591';
+    sub4[1] = '\u2911';
+    sub4[2] = '\u2512';
+    sub4[3] = '\u2693';
+    sub4[4] = '\u2514';
+    sub4[5] = '\u7915';
+    sub4[6] = '\u2916';
+    sub4[7] = '\u2917';
+    sub4[8] = '\u2918';
+    sub4[9] = '\u2919';
+    sub4[10] = '\u2921';
+    sub4[11] = '\u5922';
+    sub4[12] = '\u2923';
+    sub4[13] = '\u2924';
+    sub4[14] = '\u2925';
+    sub4[15] = '\u2926';
+    sub4[16] = '\u2927';
+    sub4[17] = '\u2928';
+    sub4[18] = '\u2928';
+    sub4[19] = '\u2929';
+    sub4[20] = '\u2930';
     
   }
 
@@ -95,9 +95,9 @@ class Main {
     int index=0;
     for(int x=0; x<=s.length()-1; x++){
       ch=s.charAt(x);
-      index=indexOf(ch,sub);
+      index=indexOf(ch,sub3);
       if(index!=-1){
-        bld+=sub2[index];
+        bld+=sub4[index];
       }
       else{
         bld+=ch;
