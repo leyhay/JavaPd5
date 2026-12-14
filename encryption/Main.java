@@ -17,28 +17,81 @@ class Main {
     sub[4] = 'u';
 
     char[] sub2 = new char[5];
-    sub2[0] = '\u2801';  // a
-    sub2[1] = '\u2811';  // e
-    sub2[2] = '\u2814';  // i
-    sub2[3] = '\u2851';  // o
-    sub2[4] = '\u2836';  // u
+    sub2[0] = '/u6536';  // a
+    sub2[1] = '/u2811';  // e
+    sub2[2] = '/u2814';  // i
+    sub2[3] = '/u2851';  // o
+    sub2[4] = '/u2836';  // u
 
-    print(indexOf('e',sub));
-    print(indexOf('\u2836',sub2));
-    
-    String file = Input.readFile("Original.txt");
-    String encodedMsg = subEncryption(file,sub,sub2);
-    Input.writeFile("Encode.txt",encodedMsg);
+//now constonats
+    char[] sub3 = new char[21];
+    sub3[0] = 'b';
+    sub3[1] = 'c';
+    sub3[2] = 'd';
+    sub3[3] = 'f';
+    sub3[4] = 'g';
+    sub3[5] = 'h';
+    sub3[6] = 'j';
+    sub3[7] = 'k';
+    sub3[8] = 'l';
+    sub3[9] = 'm';
+    sub3[10] = 'n';
+    sub3[11] = 'p';
+    sub3[12] = 'q';
+    sub3[13] = 'r';
+    sub3[14] = 's';
+    sub3[15] = 't';
+    sub3[16] = 'v';
+    sub3[17] = 'w';
+    sub3[18] = 'x';
+    sub3[19] = 'y';
+    sub3[20] = 'z';
 
-    String decodedMsg = subEncryption(encodedMsg, sub2, sub);
-    Input.writeFile("Decode.txt", decodedMsg);
-    
+    char[] sub4 = new char[21];
+    sub4[0] = '/u25910';
+    sub4[1] = '/u25910';
+    sub4[2] = '/u25910';
+    sub4[3] = '/u25910';
+    sub4[4] = 'g';
+    sub4[5] = 'h';
+    sub4[6] = 'j';
+    sub4[7] = 'k';
+    sub4[8] = 'l';
+    sub4[9] = 'm';
+    sub4[10] = 'n';
+    sub4[11] = 'p';
+    sub4[12] = 'q';
+    sub4[13] = 'r';
+    sub4[14] = 's';
+    sub4[15] = 't';
+    sub4[16] = 'v';
+    sub4[17] = 'w';
+    sub4[18] = 'x';
+    sub4[19] = 'y';
+    sub4[20] = 'z';
     
   }
 
-  String subEncryption(String s, char[] sub, char[] sub2){
+  String vowels(String s, char[] sub, char[] sub2){
     String bld="";
-    char ch ='\0';
+    char ch =' ';
+    int index=0;
+    for(int x=0; x<=s.length()-1; x++){
+      ch=s.charAt(x);
+      index=indexOf(ch,sub);
+      if(index!=-1){
+        bld+=sub2[index];
+      }
+      else{
+        bld+=ch;
+      }
+    }
+    return bld;
+  }
+
+  String consonants(String s, char[] sub3, char[] sub4){
+    String bld=""; 
+    char ch =' ';
     int index=0;
     for(int x=0; x<=s.length()-1; x++){
       ch=s.charAt(x);
