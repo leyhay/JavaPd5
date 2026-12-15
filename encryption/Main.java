@@ -7,69 +7,64 @@ class Main {
 
   void init(){
 
-    String s = "world";
+    String s = "supercalifragilisticexpiadadocious";
     // This example we are substituting vowels
     // with unicode characters
-    char[] sub = new char[5];
+    char[] sub = new char[26];
     sub[0] = 'a';
     sub[1] = 'e';
     sub[2] = 'i';
     sub[3] = 'o';
     sub[4] = 'u';
+    sub[5] = 'b';
+    sub[6] = 'c';
+    sub[7] = 'd';
+    sub[8] = 'f';
+    sub[9] = 'g';
+    sub[10] = 'h';
+    sub[11] = 'j';
+    sub[12] = 'k';
+    sub[13] = 'l';
+    sub[14] = 'm';
+    sub[15] = 'n';
+    sub[16] = 'p';
+    sub[17] = 'q';
+    sub[18] = 'r';
+    sub[19] = 's';
+    sub[20] = 't';
+    sub[21] = 'v';
+    sub[22] = 'w';
+    sub[23] = 'x';
+    sub[24] = 'y';
+    sub[25] = 'z';
 
-    char[] sub2 = new char[5];
-    sub2[0] = '\u2536';  // a
+    char[] sub2 = new char[26];
+    sub2[0] = '\u2804';  // a
     sub2[1] = '\u2811';  // e
     sub2[2] = '\u2814';  // i
     sub2[3] = '\u2851';  // o
     sub2[4] = '\u2836';  // u
-
-//now constonats
-    char[] sub3 = new char[21];
-    sub3[0] = 'b';
-    sub3[1] = 'c';
-    sub3[2] = 'd';
-    sub3[3] = 'f';
-    sub3[4] = 'g';
-    sub3[5] = 'h';
-    sub3[6] = 'j';
-    sub3[7] = 'k';
-    sub3[8] = 'l';
-    sub3[9] = 'm';
-    sub3[10] = 'n';
-    sub3[11] = 'p';
-    sub3[12] = 'q';
-    sub3[13] = 'r';
-    sub3[14] = 's';
-    sub3[15] = 't';
-    sub3[16] = 'v';
-    sub3[17] = 'w';
-    sub3[18] = 'x';
-    sub3[19] = 'y';
-    sub3[20] = 'z';
-
-    char[] sub4 = new char[21];
-    sub4[0] = '\u2591';
-    sub4[1] = '\u2911';
-    sub4[2] = '\u2512';
-    sub4[3] = '\u2693';
-    sub4[4] = '\u2514';
-    sub4[5] = '\u7915';
-    sub4[6] = '\u2916';
-    sub4[7] = '\u2917';
-    sub4[8] = '\u2918';
-    sub4[9] = '\u2919';
-    sub4[10] = '\u2921';
-    sub4[11] = '\u5922';
-    sub4[12] = '\u2923';
-    sub4[13] = '\u2924';
-    sub4[14] = '\u2925';
-    sub4[15] = '\u2926';
-    sub4[16] = '\u2927';
-    sub4[17] = '\u2928';
-    sub4[18] = '\u2928';
-    sub4[19] = '\u2929';
-    sub4[20] = '\u2930';
+    sub2[5] = '\u2EBA';  //b
+    sub2[6] = '\u2EBB';  //c
+    sub2[7] = '\u2EBC';  //d
+    sub2[8] = '\u2EBD';  //f
+    sub2[9] = '\u2EBE';  //g
+    sub2[10] = '\u2EBF';  //h
+    sub2[11] = '\u2EC0';  //j
+    sub2[12] = '\u2EC1';  //k
+    sub2[13] = '\u2EC2';  //l
+    sub2[14] = '\u2EC3';  //m
+    sub2[15] = '\u2EC4';  //n
+    sub2[16] = '\u2EC5';  //p
+    sub2[17] = '\u2EC6';  //q
+    sub2[18] = '\u2EC7';  //r
+    sub2[19] = '\u2EB9';  //s
+    sub2[20] = '\u2EC8';  //t
+    sub2[21] = '\u2EC9';  //v
+    sub2[22] = '\u2ECA';  //w
+    sub2[23] = '\u2ECB';  //x
+    sub2[24] = '\u2ECC';  //y
+    sub2[25] = '\u2ECD';  //z
     
    print(vowels(s,sub, sub2)); 
     
@@ -84,23 +79,6 @@ class Main {
       index=indexOf(ch,sub);
       if(index!=-1){
         bld+=sub2[index];
-      }
-      else{
-        bld+=ch;
-      }
-    }
-    return bld;
-  }
-
-  String consonants(String s, char[] sub3, char[] sub4){
-    String bld=""; 
-    char ch =' ';
-    int index=0;
-    for(int x=0; x<=s.length()-1; x++){
-      ch=s.charAt(x);
-      index=indexOf(ch,sub3);
-      if(index!=-1){
-        bld+=sub4[index];
       }
       else{
         bld+=ch;
