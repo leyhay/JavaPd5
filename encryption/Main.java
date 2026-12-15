@@ -7,6 +7,7 @@ class Main {
 
   void init(){
 
+    String s = "world";
     // This example we are substituting vowels
     // with unicode characters
     char[] sub = new char[5];
@@ -70,6 +71,7 @@ class Main {
     sub4[19] = '\u2929';
     sub4[20] = '\u2930';
     
+   print(vowels(s,sub, sub2)); 
     
   }
 
