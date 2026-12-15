@@ -70,6 +70,7 @@ class Main {
     sub4[19] = '\u2929';
     sub4[20] = '\u2930';
     
+    
   }
 
   String vowels(String s, char[] sub, char[] sub2){
