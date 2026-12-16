@@ -8,8 +8,8 @@ class Main {
   void init(){
 
     String s = "supercalifragilisticexpiadadocious";
-    // This example we are substituting vowels
-    // with unicode characters
+    // This example we are substituting the letters of the alphabet with unicode values
+    // braile for vowels and consonants for chinese characters
     char[] sub = new char[26];
     sub[0] = 'a';
     sub[1] = 'e';
@@ -38,6 +38,7 @@ class Main {
     sub[24] = 'y';
     sub[25] = 'z';
 
+    //changing the characters to unicode thingys
     char[] sub2 = new char[26];
     sub2[0] = '\u2804';  // a
     sub2[1] = '\u2811';  // e
@@ -65,12 +66,14 @@ class Main {
     sub2[23] = '\u2ECB';  //x
     sub2[24] = '\u2ECC';  //y
     sub2[25] = '\u2ECD';  //z
-    
-   print(vowels(s,sub, sub2)); 
+  
+    //testing out the unicode values
+   print(encode(s,sub, sub2)); 
     
   }
 
-  String vowels(String s, char[] sub, char[] sub2){
+  //encode code
+  String encode(String s, char[] sub, char[] sub2){
     String bld="";
     char ch =' ';
     int index=0;
@@ -95,6 +98,28 @@ class Main {
     }
     return -1;
   }
+  
+  //decode code
+  String decode(String s, char[] sub2, char[] sub){
+    String bld="";
+    char ch =' ';
+    int index=0;
+    for(int x=0; x<=s.length()-1; x++){
+      ch=s.charAt(x);
+      index=indexOf(ch,sub);
+      if(index!=-1){
+        bld+=sub2[index];
+      }
+      else{
+        bld+=ch;
+      }
+    }
+    return bld;
+  }
+  
+
+
+
   int randInt(int lower, int upper){
     int range = upper - lower;
     return (int)(Math.random()*range+lower);
