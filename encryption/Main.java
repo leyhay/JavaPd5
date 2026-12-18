@@ -68,7 +68,7 @@ class Main {
     sub2[25] = '\u2ECD';  //z
   
     //testing out the unicode values
-   print(encode(s,sub, sub2)); 
+   String fart = print(encode(s,sub, sub2)); 
     
   }
 
@@ -100,15 +100,15 @@ class Main {
   }
   
   //decode code
-  String decode(String s, char[] sub2, char[] sub){
+  String decode(String fart, char[] sub2, char[] sub){
     String bld="";
     char ch =' ';
     int index=0;
-    for(int x=0; x<=s.length()-1; x++){
-      ch=s.charAt(x);
-      index=indexOf(ch,sub);
+    for(int x=0; x<=fart.length()-1; x++){
+      ch=fart.charAt(x);
+      index=indexOf(ch,sub2);
       if(index!=-1){
-        bld+=sub2[index];
+        bld+=sub[index];
       }
       else{
         bld+=ch;
