@@ -5,11 +5,9 @@ class Main {
   void print(Object o){ System.out.println(o);}
   void printt(Object o){ System.out.print(o);}
 
-  String s = "supercalifragilisticexpiadadocious";
-  String fart = System.out.println(encode(s, sub, sub2));
+  
 
   void init(){
-
     // This example we are substituting the letters of the alphabet with unicode values
     // braile for vowels and consonants for chinese characters
     char[] sub = new char[26];
@@ -70,8 +68,12 @@ class Main {
     sub2[25] = '\u2ECD';  //z
   
     //testing out the unicode values
-   String fart = print(encode(s,sub, sub2)); 
-    
+    String s = "supercalifragilisticexpiadadocious";
+    String encodedMsg = encode(s,sub,sub2);
+    Input.writeFile("booty.txt",encodedMsg);
+
+    String decodedMsg = encode(encodedMsg, sub2, sub);
+    Input.writeFile("fart.txt", decodedMsg);    
   }
 
   //encode code
@@ -102,22 +104,7 @@ class Main {
   }
   
   //decode code
-  String decode(String fart, char[] sub2, char[] sub){
-    String bld="";
-    char ch =' ';
-    int index=0;
-    for(int x=0; x<=fart.length()-1; x++){
-      ch=fart.charAt(x);
-      index=indexOf(ch,sub2);
-      if(index!=-1){
-        bld+=sub[index];
-      }
-      else{
-        bld+=ch;
-      }
-    }
-    return bld;
-  }
+  
   
 
 
