@@ -5,9 +5,11 @@ class Main {
   void print(Object o){ System.out.println(o);}
   void printt(Object o){ System.out.print(o);}
 
+  String s = "supercalifragilisticexpiadadocious";
+  String fart = System.out.println(encode(s, sub, sub2));
+
   void init(){
 
-    String s = "supercalifragilisticexpiadadocious";
     // This example we are substituting the letters of the alphabet with unicode values
     // braile for vowels and consonants for chinese characters
     char[] sub = new char[26];
