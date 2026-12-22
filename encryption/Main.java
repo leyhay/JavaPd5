@@ -70,10 +70,10 @@ class Main {
     //testing out the unicode values
     String s = "supercalifragilisticexpiadadocious";
     String encodedMsg = encode(s,sub,sub2);
-    Input.writeFile("booty.txt",encodedMsg);
+    Input.writeFile("e.txt",encodedMsg);
 
     String decodedMsg = encode(encodedMsg, sub2, sub);
-    Input.writeFile("fart.txt", decodedMsg);    
+    Input.writeFile("d.txt", decodedMsg);    
   }
 
   //encode code
